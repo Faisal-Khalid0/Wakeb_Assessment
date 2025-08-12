@@ -26,7 +26,7 @@ def clean_data(df):
     # Keep only rows with quantity > 0
     df = df[pd.to_numeric(df['quantity'], errors='coerce') > 0].copy()
 
-    # Convert to nu
+    # Convert to numeric
     df['unit_price'] = pd.to_numeric(df['unit_price'], errors='coerce')
     df['quantity'] = pd.to_numeric(df['quantity'], errors='coerce')
     
